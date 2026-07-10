@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://cx0aguqyuia4h"]
+
+[ext_resource type="Script" uid="uid://b7r3yk7hjv4ep" path="res://ui_test.gd" id="1_aw5hp"]
+[ext_resource type="Texture2D" uid="uid://dsql5a7rt80ca" path="res://Assets/Textures/circlebg.png" id="1_phn2e"]
+[ext_resource type="Texture2D" uid="uid://c83e4s7gxltw5" path="res://Assets/Textures/circlefrnt.png" id="2_aw5hp"]
+
+[node name="UiTest" type="Control" unique_id=400144580]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_aw5hp")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1734668775]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.5251013, 0.5251013, 0.5251013, 1)
+
+[node name="CircleProgress" type="TextureProgressBar" parent="." unique_id=1164155708]
+layout_mode = 0
+offset_left = 410.0
+offset_top = 212.0
+offset_right = 593.0
+offset_bottom = 395.0
+value = 20.0
+fill_mode = 4
+nine_patch_stretch = true
+texture_under = ExtResource("1_phn2e")
+texture_progress = ExtResource("2_aw5hp")
+
+[node name="PLabel" type="Label" parent="CircleProgress" unique_id=278866391]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+vertical_alignment = 1

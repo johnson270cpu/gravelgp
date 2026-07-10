@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cc1gcxgdimklv"]
+
+[sub_resource type="Gradient" id="Gradient_7y88m"]
+offsets = PackedFloat32Array(0.7298387, 1)
+colors = PackedColorArray(0.23798665, 0.49897945, 1, 0.12156863, 0.40784314, 0.53333336, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_2by3q"]
+gradient = SubResource("Gradient_7y88m")
+fill = 1
+fill_from = Vector2(0.52034885, 0.502907)
+fill_to = Vector2(0.81104654, 0.13662791)
+
+[node name="Smoke" type="Sprite3D" unique_id=1064004184]
+pixel_size = 0.03
+billboard = 1
+texture = SubResource("GradientTexture2D_2by3q")
